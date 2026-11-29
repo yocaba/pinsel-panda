@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" stroke="#000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<title>Space station</title>
+<polygon points="132.7,80 117.8,90.1 125.6,106.3 107.6,107.6 106.4,125.6 90.1,117.8 80,132.7 69.9,117.8 53.7,125.6 52.4,107.6 34.4,106.3 42.2,90.1 27.3,80 42.2,69.9 34.4,53.6 52.4,52.4 53.6,34.4 69.9,42.2 80,27.3 90.1,42.2 106.4,34.4 107.6,52.4 125.6,53.6 117.8,69.9" fill="#fff"/><circle cx="80" cy="80" r="34" fill="#fff"/><circle cx="80" cy="80" r="26.5" stroke-width="3"/><circle cx="68.8" cy="76.6" r="2.7" fill="#000"/><circle cx="91.2" cy="76.6" r="2.7" fill="#000"/><path d="M68.8,85.6 Q80,95.7 91.2,85.6" stroke-width="3"/>
+<circle cx="720" cy="80" r="38" fill="#fff"/><circle cx="706.7" cy="68.6" r="9.1" fill="#fff" stroke-width="3"/><circle cx="732.2" cy="89.5" r="6.8" fill="#fff" stroke-width="3"/><circle cx="730.6" cy="65.6" r="4.6" fill="#fff" stroke-width="3"/><circle cx="709.4" cy="95.2" r="4.6" fill="#fff" stroke-width="3"/><circle cx="721.9" cy="81.9" r="3" fill="#fff" stroke-width="3"/>
+<polygon points="250,44 254.2,54.2 265.2,55.1 256.8,62.2 259.4,72.9 250,67.2 240.6,72.9 243.2,62.2 234.8,55.1 245.8,54.2" fill="#fff"/><polygon points="560,36 563.7,44.9 573.3,45.7 566,51.9 568.2,61.3 560,56.3 551.8,61.3 554,51.9 546.7,45.7 556.3,44.9" fill="#fff"/><polygon points="60,316 63.7,324.9 73.3,325.7 66,331.9 68.2,341.3 60,336.3 51.8,341.3 54,331.9 46.7,325.7 56.3,324.9" fill="#fff"/><polygon points="740,314 744.2,324.2 755.2,325.1 746.8,332.2 749.4,342.9 740,337.2 730.6,342.9 733.2,332.2 724.8,325.1 735.8,324.2" fill="#fff"/><polygon points="330,408 333.2,415.6 341.4,416.3 335.1,421.7 337.1,429.7 330,425.4 322.9,429.7 324.9,421.7 318.6,416.3 326.8,415.6" fill="#fff"/><path d="M180,160 Q180,170 190,170 Q180,170 180,180 Q180,170 170,170 Q180,170 180,160 Z" fill="#fff" stroke-width="3"/><path d="M620,148 Q620,160 632,160 Q620,160 620,172 Q620,160 608,160 Q620,160 620,148 Z" fill="#fff" stroke-width="3"/><path d="M130,400 Q130,410 140,410 Q130,410 130,420 Q130,410 120,410 Q130,410 130,400 Z" fill="#fff" stroke-width="3"/><path d="M700,201 Q700,210 709,210 Q700,210 700,219 Q700,210 691,210 Q700,210 700,201 Z" fill="#fff" stroke-width="3"/><circle cx="330" cy="30" r="3" fill="#000"/><circle cx="460" cy="90" r="3" fill="#000"/><circle cx="20" cy="200" r="3" fill="#000"/><circle cx="780" cy="180" r="3" fill="#000"/><circle cx="250" cy="380" r="3" fill="#000"/><circle cx="560" cy="410" r="3" fill="#000"/><circle cx="480" cy="30" r="3" fill="#000"/>
+<!-- earth -->
+<clipPath id="earth"><path d="M0,520 Q400,400 800,520 V600 H0 Z"/></clipPath>
+<path d="M0,520 Q400,400 800,520 V600 H0 Z" fill="#fff"/>
+<g clip-path="url(#earth)" stroke-width="3">
+<path d="M120,600 C110,540 190,500 250,510 C300,520 290,560 330,570 C360,580 350,600 350,610 Z" fill="#fff"/>
+<path d="M480,480 C520,460 600,470 640,500 C680,525 620,560 580,545 C540,532 500,540 470,520 C450,505 460,490 480,480 Z" fill="#fff"/>
+<path d="M680,600 C690,570 740,555 790,565 L800,600 Z" fill="#fff"/>
+<path d="M40,560 Q70,545 95,560 M390,500 Q420,485 445,500 M600,590 Q630,575 655,590" />
+</g>
+<!-- tether and astronaut -->
+<path d="M470,250 C560,300 620,360 672,398" stroke-width="3"/>
+<g transform="translate(700,415) rotate(25)"><rect x="-20" y="-4" width="40" height="36" rx="6" fill="#fff"/><path d="M-12,8 Q-30,4 -36,-14" stroke-width="16"/><path d="M-12,8 Q-30,4 -36,-14" stroke="#fff" stroke-width="5"/><path d="M12,8 Q32,14 38,28" stroke-width="16"/><path d="M12,8 Q32,14 38,28" stroke="#fff" stroke-width="5"/><path d="M-8,30 L-14,54" stroke-width="18"/><path d="M-8,30 L-14,54" stroke="#fff" stroke-width="8"/><path d="M8,30 L18,52" stroke-width="18"/><path d="M8,30 L18,52" stroke="#fff" stroke-width="8"/><circle cx="-37" cy="-18" r="8" fill="#fff"/><circle cx="39" cy="31" r="8" fill="#fff"/><rect x="-15" y="0" width="30" height="38" rx="8" fill="#fff"/><rect x="-8" y="10" width="16" height="10" rx="3" fill="#fff" stroke-width="3"/><circle cx="0" cy="-16" r="20" fill="#fff"/><ellipse cx="3" cy="-16" rx="12" ry="9" fill="#fff"/><path d="M-2,-21 Q2,-25 7,-22" stroke-width="3"/></g>
+<!-- truss and panels -->
+<rect x="120" y="222" width="560" height="16" fill="#fff"/>
+<clipPath id="truss"><rect x="120" y="222" width="560" height="16"/></clipPath>
+<g clip-path="url(#truss)" stroke-width="2.5"><path d="M120,230 L136,222 L152,238 L168,222 L184,238 L200,222 L216,238 L232,222 L248,238 L264,222 L280,238 L296,222 L312,238 L328,222 L344,238 L360,222 L376,238 L392,222 L408,238 L424,222 L440,238 L456,222 L472,238 L488,222 L504,238 L520,222 L536,238 L552,222 L568,238 L584,222 L600,238 L616,222 L632,238 L648,222 L664,238 L680,222"/></g>
+<path d="M210,210 V222 M210,238 V250 M590,210 V222 M590,238 V250" stroke-width="3"/>
+<clipPath id="p1"><rect x="130" y="110" width="160" height="100"/></clipPath><rect x="130" y="110" width="160" height="100" fill="#fff"/><g clip-path="url(#p1)" stroke-width="2.5"><path d="M150,110 V210 M170,110 V210 M190,110 V210 M210,110 V210 M230,110 V210 M250,110 V210 M270,110 V210 M130,160.0 H290"/></g><clipPath id="p2"><rect x="130" y="250" width="160" height="100"/></clipPath><rect x="130" y="250" width="160" height="100" fill="#fff"/><g clip-path="url(#p2)" stroke-width="2.5"><path d="M150,250 V350 M170,250 V350 M190,250 V350 M210,250 V350 M230,250 V350 M250,250 V350 M270,250 V350 M130,300.0 H290"/></g><clipPath id="p3"><rect x="510" y="110" width="160" height="100"/></clipPath><rect x="510" y="110" width="160" height="100" fill="#fff"/><g clip-path="url(#p3)" stroke-width="2.5"><path d="M530,110 V210 M550,110 V210 M570,110 V210 M590,110 V210 M610,110 V210 M630,110 V210 M650,110 V210 M510,160.0 H670"/></g><clipPath id="p4"><rect x="510" y="250" width="160" height="100"/></clipPath><rect x="510" y="250" width="160" height="100" fill="#fff"/><g clip-path="url(#p4)" stroke-width="2.5"><path d="M530,250 V350 M550,250 V350 M570,250 V350 M590,250 V350 M610,250 V350 M630,250 V350 M650,250 V350 M510,300.0 H670"/></g>
+<!-- modules -->
+<path d="M400,120 V88"/><path d="M380,82 Q400,108 422,78 Z" fill="#fff"/>
+<rect x="375" y="118" width="50" height="84" rx="12" fill="#fff"/>
+<path d="M375,140 H425 M375,180 H425" stroke-width="3"/>
+<rect x="430" y="132" width="56" height="26" fill="#fff"/>
+<clipPath id="rad"><rect x="430" y="132" width="56" height="26"/></clipPath>
+<g clip-path="url(#rad)" stroke-width="2.5"><path d="M488.9,83.3 L488.9,206.7 M478.9,83.3 L478.9,206.7 M468.9,83.3 L468.9,206.7 M458.9,83.3 L458.9,206.7 M448.9,83.3 L448.9,206.7 M438.9,83.3 L438.9,206.7 M428.9,83.3 L428.9,206.7"/></g>
+<path d="M425,145 H430" stroke-width="3"/>
+<rect x="320" y="195" width="160" height="72" rx="16" fill="#fff"/>
+<path d="M352,195 V267 M448,195 V267" stroke-width="3"/>
+<circle cx="382" cy="231" r="11" fill="#fff" stroke-width="3"/><circle cx="418" cy="231" r="11" fill="#fff" stroke-width="3"/>
+<circle cx="400" cy="296" r="28" fill="#fff"/><circle cx="400" cy="296" r="14" stroke-width="3"/>
+<!-- capsule -->
+<rect x="385" y="322" width="30" height="12" fill="#fff"/>
+<path d="M380,334 H420 L440,392 Q400,402 360,392 Z" fill="#fff"/>
+<circle cx="400" cy="358" r="9" fill="#fff" stroke-width="3"/>
+<path d="M368,378 Q400,386 432,378" stroke-width="3"/>
+</svg>

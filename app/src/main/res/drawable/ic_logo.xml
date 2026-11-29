@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher icon as a plain drawable for in-app use (adaptive icons can't be drawn by Compose). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+    <group android:translateX="-18" android:translateY="-18">
+    <path android:fillColor="@color/ic_launcher_background" android:pathData="M18,54a36,36 0 1,0 72,0a36,36 0 1,0 -72,0z" />
+    <path android:fillColor="#212121" android:pathData="M27,38a9,9 0 1,0 18,0a9,9 0 1,0 -18,0z" />
+    <path android:fillColor="#212121" android:pathData="M63,38a9,9 0 1,0 18,0a9,9 0 1,0 -18,0z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M29,58a25,22 0 1,0 50,0a25,22 0 1,0 -50,0z" />
+    <group android:pivotX="44" android:pivotY="55" android:rotation="30">
+        <path android:fillColor="#212121" android:pathData="M38,55a6,8.5 0 1,0 12,0a6,8.5 0 1,0 -12,0z" />
+    </group>
+    <group android:pivotX="64" android:pivotY="55" android:rotation="-30">
+        <path android:fillColor="#212121" android:pathData="M58,55a6,8.5 0 1,0 12,0a6,8.5 0 1,0 -12,0z" />
+    </group>
+    <path android:fillColor="#FFFFFF" android:pathData="M42.7,54a2.3,2.3 0 1,0 4.6,0a2.3,2.3 0 1,0 -4.6,0z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M60.7,54a2.3,2.3 0 1,0 4.6,0a2.3,2.3 0 1,0 -4.6,0z" />
+    <path android:fillColor="#212121" android:pathData="M50,63Q54,61 58,63Q56,67 54,67.5Q52,67 50,63Z" />
+    <path
+        android:strokeColor="#212121"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:pathData="M50,70Q54,73 58,70" />
+    <path android:fillColor="#F48FB1" android:pathData="M35,65a3,3 0 1,0 6,0a3,3 0 1,0 -6,0z" />
+    <path android:fillColor="#F48FB1" android:pathData="M67,65a3,3 0 1,0 6,0a3,3 0 1,0 -6,0z" />
+    <group android:pivotX="74" android:pivotY="74" android:rotation="40">
+        <path android:fillColor="#8D6E63" android:pathData="M71.5,73.5a2.5,2.5 0 0,1 5,0V85.5a2.5,2.5 0 0,1 -5,0Z" />
+        <path android:fillColor="#B0BEC5" android:pathData="M70.5,66H77.5V72H70.5Z" />
+        <path android:fillColor="#E53935" android:pathData="M70.5,66C70.5,63 72,61 74,58C76,61 77.5,63 77.5,66Z" />
+    </group>
+    </group>
+</vector>

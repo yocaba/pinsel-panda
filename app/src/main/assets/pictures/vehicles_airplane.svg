@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" stroke="#000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<title>Airplane</title>
+<polygon points="746.5,70 733.3,78.9 740.3,93.2 724.4,94.4 723.2,110.3 708.9,103.3 700,116.5 691.1,103.3 676.8,110.3 675.6,94.4 659.7,93.2 666.7,78.9 653.5,70 666.7,61.1 659.7,46.8 675.6,45.6 676.8,29.7 691.1,36.7 700,23.5 708.9,36.7 723.2,29.7 724.4,45.6 740.3,46.7 733.3,61.1" fill="#fff"/><circle cx="700" cy="70" r="30" fill="#fff"/><circle cx="700" cy="70" r="23.4" stroke-width="3"/><circle cx="690.1" cy="67" r="2.4" fill="#000"/><circle cx="709.9" cy="67" r="2.4" fill="#000"/><path d="M690.1,75 Q700,83.9 709.9,75" stroke-width="3"/><path d="M120,110 C99,110 99,82 123.5,80.6 C127,54 169,50.5 179.5,75 C193.5,54 232,61 225,89 C246,92.5 246,110 225,110 Z" fill="#fff"/><path d="M450,90 C435,90 435,70 452.5,69 C455,50 485,47.5 492.5,65 C502.5,50 530,55 525,75 C540,77.5 540,90 525,90 Z" fill="#fff"/><path d="M600,470 C582,470 582,446 603,444.8 C606,422 642,419 651,440 C663,422 696,428 690,452 C708,455 708,470 690,470 Z" fill="#fff"/>
+<path d="M314,70 Q322,60 330,70 Q338,60 346,70" stroke-width="3"/><path d="M358.8,90 Q364.4,83 370,90 Q375.6,83 381.2,90" stroke-width="3"/>
+<!-- hot air balloon -->
+<clipPath id="balloon"><path d="M60,430 C10,430 10,340 60,330 C110,340 110,430 60,430 Z"/></clipPath>
+<path d="M60,430 C10,430 10,340 60,330 C110,340 110,430 60,430 Z" fill="#fff"/>
+<g clip-path="url(#balloon)" stroke-width="2.5"><path d="M40,330 C30,370 35,410 50,430 M80,330 C90,370 85,410 70,430 M10,380 H110" stroke-width="3"/></g>
+<path d="M45,428 L50,455 M75,428 L70,455" stroke-width="3"/><rect x="45" y="455" width="30" height="22" rx="4" fill="#fff" stroke-width="3"/>
+<!-- city below -->
+<path d="M120,600 V530 H170 V600 M190,600 V500 H240 V600 M260,600 V545 H320 V600 M500,600 V520 H560 V600 M580,600 V490 H630 V600 M650,600 V540 H720 V600" fill="#fff" stroke-width="3"/>
+<path d="M135,550 h10 M150,570 h10 M205,520 h10 M220,545 h10 M205,570 h10 M280,565 h10 M515,540 h10 M535,565 h10 M595,510 h10 M610,535 h10 M595,560 h10 M670,560 h10" stroke-width="3"/>
+<path d="M0,600 H800"/>
+<!-- plane -->
+<path d="M380,300 L250,470 L310,470 L480,305 Z" fill="#fff"/>
+<path d="M380,290 L300,160 L350,160 L470,290 Z" fill="#fff"/>
+<ellipse cx="330" cy="430" rx="30" ry="16" transform="rotate(-50 330 430)" fill="#fff"/>
+<path d="M110,280 L60,170 L120,170 L190,265 Z" fill="#fff"/>
+<path d="M90,300 C90,270 140,255 220,255 L620,255 C680,255 730,275 740,300 C730,325 680,345 620,345 L220,345 C140,345 90,330 90,300 Z" fill="#fff"/>
+<path d="M90,300 C150,320 400,330 740,300" stroke-width="3"/>
+<path d="M660,265 C690,268 715,280 725,295 H660 Z" fill="#fff"/>
+<circle cx="200" cy="285" r="11" fill="#fff" stroke-width="3"/><circle cx="240" cy="285" r="11" fill="#fff" stroke-width="3"/><circle cx="280" cy="285" r="11" fill="#fff" stroke-width="3"/><circle cx="320" cy="285" r="11" fill="#fff" stroke-width="3"/><circle cx="360" cy="285" r="11" fill="#fff" stroke-width="3"/><circle cx="400" cy="285" r="11" fill="#fff" stroke-width="3"/><circle cx="440" cy="285" r="11" fill="#fff" stroke-width="3"/><circle cx="480" cy="285" r="11" fill="#fff" stroke-width="3"/><circle cx="520" cy="285" r="11" fill="#fff" stroke-width="3"/><circle cx="560" cy="285" r="11" fill="#fff" stroke-width="3"/><circle cx="600" cy="285" r="11" fill="#fff" stroke-width="3"/>
+<path d="M560,270 V330 H600 V270 Z" fill="#fff" stroke-width="3"/>
+<polygon points="90,188 95.8,202 110.9,203.2 99.4,213.1 102.9,227.8 90,219.9 77.1,227.8 80.6,213.1 69.1,203.2 84.2,202" fill="#fff"/>
+<path d="M150,330 H220 M150,320 H200" stroke-width="3"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" stroke="#000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<title>Bathtub</title>
+<clipPath id="wall"><rect x="0" y="0" width="800" height="520"/></clipPath>
+<g clip-path="url(#wall)" stroke-width="3"><path d="M60,0 V520 M140,0 V520 M220,0 V520 M300,0 V520 M380,0 V520 M460,0 V520 M540,0 V520 M620,0 V520 M700,0 V520 M780,0 V520 M0,60 H800 M0,140 H800 M0,220 H800 M0,300 H800 M0,380 H800 M0,460 H800"/></g>
+<path d="M0,520 H800"/>
+<path d="M0,560 H800 M200,520 L180,600 M420,520 L420,600 M640,520 L660,600" stroke-width="3"/>
+<!-- towel -->
+<path d="M690,150 H784" stroke-width="10"/>
+<rect x="702" y="150" width="70" height="150" rx="4" fill="#fff"/><path d="M702,262 H772 M702,276 H772" stroke-width="3"/>
+<!-- faucet -->
+<circle cx="80" cy="190" r="13" fill="#fff"/><circle cx="122" cy="190" r="13" fill="#fff"/>
+<path d="M50,214 H150 Q176,214 176,240 V262" stroke-width="20"/><path d="M50,214 H150 Q176,214 176,240 V262" stroke="#fff" stroke-width="10"/>
+<path d="M176,273 C177.8,278.4 181.4,282 181.4,285.1 A5.4,5.4 0 0,1 170.6,285.1 C170.6,282 174.2,278.4 176,273 Z" fill="#fff" stroke-width="3"/>
+<!-- tub -->
+<ellipse cx="220" cy="502" rx="24" ry="15" fill="#fff"/><ellipse cx="580" cy="502" rx="24" ry="15" fill="#fff"/>
+<path d="M120,300 H680 Q690,300 690,312 Q680,470 560,490 H240 Q120,470 110,312 Q110,300 120,300 Z" fill="#fff"/>
+<path d="M150,340 Q400,360 650,340" stroke-width="3"/>
+<circle cx="160" cy="290" r="26" fill="#fff"/><circle cx="205" cy="278" r="32" fill="#fff"/><circle cx="255" cy="286" r="26" fill="#fff"/><circle cx="300" cy="272" r="34" fill="#fff"/><circle cx="350" cy="284" r="28" fill="#fff"/><circle cx="400" cy="270" r="32" fill="#fff"/><circle cx="450" cy="282" r="28" fill="#fff"/><circle cx="500" cy="272" r="30" fill="#fff"/><circle cx="550" cy="284" r="26" fill="#fff"/><circle cx="600" cy="276" r="30" fill="#fff"/><circle cx="645" cy="290" r="24" fill="#fff"/><circle cx="240" cy="250" r="20" fill="#fff"/><circle cx="350" cy="246" r="22" fill="#fff"/><circle cx="470" cy="248" r="18" fill="#fff"/>
+<rect x="100" y="292" width="600" height="24" rx="12" fill="#fff"/>
+<path d="M509.4,234.6 L522.6,245.6 C516,274.2 593,283 608.4,250 C593,243.4 571,243.4 560,243.4 Z" fill="#fff"/><path d="M542.4,250 Q560,265.4 579.8,252.2" stroke-width="3"/><circle cx="584.2" cy="221.4" r="22" fill="#fff"/><path d="M601.8,217 L626,223.6 L601.8,230.2 Z" fill="#fff"/><circle cx="590.8" cy="214.8" r="3.3" fill="#000"/>
+<circle cx="300" cy="160" r="22" fill="#fff"/><path d="M289.0,155.6 Q290.1,147.9 297.8,146.8" stroke-width="3"/><circle cx="370" cy="110" r="14" fill="#fff"/><path d="M363.0,107.2 Q363.7,102.3 368.6,101.6" stroke-width="3"/><circle cx="430" cy="175" r="18" fill="#fff"/><path d="M421.0,171.4 Q421.9,165.1 428.2,164.2" stroke-width="3"/><circle cx="240" cy="90" r="12" fill="#fff"/><path d="M234.0,87.6 Q234.6,83.4 238.8,82.8" stroke-width="3"/><circle cx="620" cy="140" r="16" fill="#fff"/><path d="M612.0,136.8 Q612.8,131.2 618.4,130.4" stroke-width="3"/><circle cx="200" cy="180" r="10" fill="#fff"/><path d="M195.0,178.0 Q195.5,174.5 199.0,174.0" stroke-width="3"/>
+<rect x="260" y="540" width="280" height="38" rx="12" fill="#fff"/>
+<path d="M290,542 V576 M320,542 V576 M350,542 V576 M380,542 V576 M410,542 V576 M440,542 V576 M470,542 V576 M500,542 V576 M530,542 V576" stroke-width="3"/>
+</svg>

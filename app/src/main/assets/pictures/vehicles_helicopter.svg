@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" stroke="#000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<title>Helicopter</title>
+<polygon points="743.4,70 731.1,78.3 737.6,91.7 722.8,92.8 721.7,107.6 708.3,101.1 700,113.4 691.7,101.1 678.3,107.6 677.2,92.8 662.4,91.7 668.9,78.3 656.6,70 668.9,61.7 662.4,48.3 677.2,47.2 678.3,32.4 691.7,38.9 700,26.6 708.3,38.9 721.7,32.4 722.8,47.2 737.6,48.3 731.1,61.7" fill="#fff"/><circle cx="700" cy="70" r="28" fill="#fff"/><circle cx="700" cy="70" r="21.8" stroke-width="3"/><circle cx="690.8" cy="67.2" r="2.2" fill="#000"/><circle cx="709.2" cy="67.2" r="2.2" fill="#000"/><path d="M690.8,74.6 Q700,82.9 709.2,74.6" stroke-width="3"/><path d="M120,90 C103.5,90 103.5,68 122.8,66.9 C125.5,46 158.5,43.2 166.8,62.5 C177.8,46 208,51.5 202.5,73.5 C219,76.2 219,90 202.5,90 Z" fill="#fff"/><path d="M560,160 C545,160 545,140 562.5,139 C565,120 595,117.5 602.5,135 C612.5,120 640,125 635,145 C650,147.5 650,160 635,160 Z" fill="#fff"/>
+<path d="M134,200 Q142,190 150,200 Q158,190 166,200" stroke-width="3"/><path d="M178.8,220 Q184.4,213 190,220 Q195.6,213 201.2,220" stroke-width="3"/>
+<!-- mountains and helipad -->
+<path d="M0,480 L150,330 L230,400 L330,290 L480,480 Z" fill="#fff"/>
+<path d="M300,330 L330,290 L360,330 L345,325 L330,340 L315,325 Z M125,355 L150,330 L175,355 L160,352 L150,362 L140,352 Z" fill="#fff" stroke-width="3"/>
+<rect x="494" y="462" width="12" height="18" fill="#fff"/><path d="M500,360 L521.6,418.8 Q500,428.8 478.4,418.8 Z" fill="#fff"/><path d="M500,386.4 L531.2,440.4 Q500,450.4 468.8,440.4 Z" fill="#fff"/><path d="M500,412.8 L540.8,462 Q500,472 459.2,462 Z" fill="#fff"/><rect x="555.5" y="466.5" width="9" height="13.5" fill="#fff"/><path d="M560,390 L576.2,434.1 Q560,444.1 543.8,434.1 Z" fill="#fff"/><path d="M560,409.8 L583.4,450.3 Q560,460.3 536.6,450.3 Z" fill="#fff"/><path d="M560,429.6 L590.6,466.5 Q560,476.5 529.4,466.5 Z" fill="#fff"/>
+<path d="M0,480 H800"/>
+<ellipse cx="660" cy="520" rx="120" ry="34" fill="#fff"/>
+<ellipse cx="660" cy="520" rx="95" ry="25" stroke-width="3"/>
+<path d="M640,505 V535 M680,505 V535 M640,520 H680" stroke-width="5"/>
+<!-- helicopter -->
+<path d="M540,280 L700,250 L705,280 L560,310 Z" fill="#fff"/>
+<path d="M690,215 L710,255 L725,252 L715,212 Z" fill="#fff"/>
+<circle cx="712" cy="262" r="22" fill="#fff" stroke-width="3"/><path d="M712,240 V284 M690,262 H734" stroke-width="3"/>
+<path d="M290,400 H520 M320,370 V400 M480,370 V400" stroke-width="8"/>
+<path d="M280,400 C270,400 270,385 280,385" stroke-width="8"/>
+<clipPath id="heli"><path d="M250,300 C250,220 320,190 400,190 C500,190 560,240 560,300 C560,350 520,370 460,370 L320,370 C270,370 250,340 250,300 Z"/></clipPath>
+<path d="M250,300 C250,220 320,190 400,190 C500,190 560,240 560,300 C560,350 520,370 460,370 L320,370 C270,370 250,340 250,300 Z" fill="#fff"/>
+<g clip-path="url(#heli)" stroke-width="2.5"><path d="M250,320 C350,340 450,340 570,315 L570,330 C450,355 350,355 250,335 Z" stroke-width="3"/></g>
+<path d="M270,280 C270,230 320,210 370,212 L380,290 L280,300 Z" fill="#fff"/>
+<path d="M290,280 L330,230 M305,290 L345,240" stroke-width="3"/>
+<rect x="400" y="230" width="70" height="60" rx="8" fill="#fff"/>
+<path d="M435,230 V290 M400,260 H470" stroke-width="3"/>
+<rect x="380" y="165" width="50" height="25" rx="6" fill="#fff"/>
+<path d="M405,165 V150" stroke-width="8"/>
+<path d="M150,145 H660" stroke-width="12"/><path d="M150,145 H660" stroke="#fff" stroke-width="4"/>
+<circle cx="405" cy="146" r="12" fill="#fff"/>
+<circle cx="330" cy="255" r="16" fill="#fff" stroke-width="3"/><circle cx="325" cy="252" r="2" fill="#000"/><circle cx="337" cy="252" r="2" fill="#000"/><path d="M325,262 Q331,266 337,262" stroke-width="3"/>
+</svg>

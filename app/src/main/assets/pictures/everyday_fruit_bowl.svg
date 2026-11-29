@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" stroke="#000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<title>Fruit bowl</title>
+<path d="M0,520 H800"/>
+<path d="M0,550 Q200,540 400,552 Q600,564 800,548 M0,580 Q250,572 500,584 Q650,590 800,578" stroke-width="3"/>
+<ellipse cx="400" cy="380" rx="220" ry="32" fill="#fff"/>
+<!-- pear -->
+<path d="M250,226 C228,228 232,260 238,275 C208,295 198,350 250,374 C302,350 292,295 262,275 C268,260 272,228 250,226 Z" fill="#fff"/>
+<path d="M250,228 Q252,212 262,204" stroke-width="5"/><g transform="translate(256,214) rotate(-30)"><path d="M0,0 C10.2,-12.9 27.2,-10.3 34,0 C27.2,10.3 10.2,12.9 0,0 Z" fill="#fff"/><path d="M0,0 L28.9,0 M14.8,0 L19.9,-7.1 M14.8,0 L19.9,7.1" stroke-width="3"/></g>
+<!-- grapes -->
+<circle cx="520" cy="300" r="19" fill="#fff"/><circle cx="556" cy="298" r="19" fill="#fff"/><circle cx="590" cy="304" r="19" fill="#fff"/><circle cx="538" cy="330" r="19" fill="#fff"/><circle cx="574" cy="332" r="19" fill="#fff"/><circle cx="604" cy="336" r="19" fill="#fff"/><circle cx="556" cy="362" r="19" fill="#fff"/><circle cx="590" cy="364" r="19" fill="#fff"/>
+<path d="M556,282 Q560,262 574,256" stroke-width="5"/><g transform="translate(566,266) rotate(-10)"><path d="M0,0 C12,-15.2 32,-12.2 40,0 C32,12.2 12,15.2 0,0 Z" fill="#fff"/><path d="M0,0 L34,0 M12.1,0 L18.1,-8.4 M12.1,0 L18.1,8.4 M24.2,0 L30.2,-8.4 M24.2,0 L30.2,8.4" stroke-width="3"/></g>
+<!-- orange and apple -->
+<circle cx="420" cy="330" r="54" fill="#fff"/>
+<circle cx="395" cy="310" r="2.5" fill="#000"/><circle cx="440" cy="305" r="2.5" fill="#000"/><circle cx="425" cy="340" r="2.5" fill="#000"/><circle cx="400" cy="355" r="2.5" fill="#000"/><circle cx="450" cy="345" r="2.5" fill="#000"/><circle cx="415" cy="290" r="2.5" fill="#000"/>
+<g transform="translate(420,278) rotate(-60)"><path d="M0,0 C12,-15.2 32,-12.2 40,0 C32,12.2 12,15.2 0,0 Z" fill="#fff"/><path d="M0,0 L34,0 M12.1,0 L18.1,-8.4 M12.1,0 L18.1,8.4 M24.2,0 L30.2,-8.4 M24.2,0 L30.2,8.4" stroke-width="3"/></g>
+<path d="M320,312.6 C303.2,295.8 273.8,304.2 278,337.8 C280.1,375.6 307.4,386.1 320,377.7 C332.6,386.1 359.9,375.6 362,337.8 C366.2,304.2 336.8,295.8 320,312.6 Z" fill="#fff"/><path d="M320,312.6 Q324.2,295.8 330.5,287.4" stroke-width="3"/><path d="M324.2,297.9 Q345.2,279 357.8,295.8 Q341,304.2 324.2,297.9 Z" fill="#fff" stroke-width="3"/>
+<path d="M296,300 C336,246 440,236 502,272 C492,276 484,282 480,290 C430,264 350,272 310,312 Z" fill="#fff"/>
+<path d="M502,272 L514,266 M310,312 L300,320" stroke-width="5"/>
+<path d="M330,292 C370,262 430,258 472,270" stroke-width="3"/>
+<!-- bowl -->
+<ellipse cx="400" cy="572" rx="80" ry="14" fill="#fff"/>
+<clipPath id="bowl"><path d="M180,380 Q400,412 620,380 Q610,560 400,568 Q190,560 180,380 Z"/></clipPath>
+<path d="M180,380 Q400,412 620,380 Q610,560 400,568 Q190,560 180,380 Z" fill="#fff"/>
+<g clip-path="url(#bowl)" stroke-width="3"><path d="M190,440 Q400,474 610,440 M200,480 Q400,512 600,480"/><circle cx="230" cy="463.9" r="6"/><circle cx="270" cy="461.6" r="6"/><circle cx="310" cy="456.8" r="6"/><circle cx="350" cy="456.9" r="6"/><circle cx="390" cy="461.7" r="6"/><circle cx="430" cy="463.9" r="6"/><circle cx="470" cy="460.2" r="6"/><circle cx="510" cy="456.2" r="6"/><circle cx="550" cy="458" r="6"/></g>
+<!-- on the table -->
+<path d="M632,470 C626,500 640,526 656,536 C672,526 686,500 680,470 Q656,460 632,470 Z" fill="#fff"/>
+<path d="M632,470 L640,456 L650,468 L658,452 L666,468 L676,456 L680,470" fill="#fff" stroke-width="3"/>
+<circle cx="645" cy="485" r="2" fill="#000"/><circle cx="665" cy="488" r="2" fill="#000"/><circle cx="655" cy="505" r="2" fill="#000"/><circle cx="643" cy="502" r="2" fill="#000"/><circle cx="668" cy="506" r="2" fill="#000"/><circle cx="656" cy="522" r="2" fill="#000"/>
+<path d="M120,470 Q140,420 170,410 M160,474 Q160,430 170,410" stroke-width="5"/>
+<circle cx="120" cy="490" r="22" fill="#fff"/><circle cx="162" cy="494" r="22" fill="#fff"/>
+<g transform="translate(170,410) rotate(-20)"><path d="M0,0 C12,-15.2 32,-12.2 40,0 C32,12.2 12,15.2 0,0 Z" fill="#fff"/><path d="M0,0 L34,0 M12.1,0 L18.1,-8.4 M12.1,0 L18.1,8.4 M24.2,0 L30.2,-8.4 M24.2,0 L30.2,8.4" stroke-width="3"/></g>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none" stroke="#000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<title>Rocket</title>
+<polygon points="520,40 525.3,52.7 539,53.8 528.6,62.8 531.8,76.2 520,69 508.2,76.2 511.4,62.8 501,53.8 514.7,52.7" fill="#fff"/><polygon points="470,498 475.8,512 490.9,513.2 479.4,523.1 482.9,537.8 470,529.9 457.1,537.8 460.6,523.1 449.1,513.2 464.2,512" fill="#fff"/><polygon points="90,452 94.8,463.4 107.1,464.4 97.7,472.5 100.6,484.6 90,478.1 79.4,484.6 82.3,472.5 72.9,464.4 85.2,463.4" fill="#fff"/><polygon points="545,316 548.7,324.9 558.3,325.7 551,331.9 553.2,341.3 545,336.3 536.8,341.3 539,331.9 531.7,325.7 541.3,324.9" fill="#fff"/><polygon points="60,624 64.2,634.2 75.2,635.1 66.8,642.2 69.4,652.9 60,647.2 50.6,652.9 53.2,642.2 44.8,635.1 55.8,634.2" fill="#fff"/><polygon points="540,672 544.8,683.4 557.1,684.4 547.7,692.5 550.6,704.6 540,698.1 529.4,704.6 532.3,692.5 522.9,684.4 535.2,683.4" fill="#fff"/>
+<path d="M250,26 Q250,40 264,40 Q250,40 250,54 Q250,40 236,40 Q250,40 250,26 Z" fill="#fff" stroke-width="3"/><path d="M440,228 Q440,240 452,240 Q440,240 440,252 Q440,240 428,240 Q440,240 440,228 Z" fill="#fff" stroke-width="3"/><path d="M150,368 Q150,380 162,380 Q150,380 150,392 Q150,380 138,380 Q150,380 150,368 Z" fill="#fff" stroke-width="3"/><path d="M520,440 Q520,450 530,450 Q520,450 520,460 Q520,450 510,450 Q520,450 520,440 Z" fill="#fff" stroke-width="3"/><path d="M80,290 Q80,300 90,300 Q80,300 80,310 Q80,300 70,300 Q80,300 80,290 Z" fill="#fff" stroke-width="3"/>
+<circle cx="30" cy="60" r="3" fill="#000"/><circle cx="180" cy="30" r="3" fill="#000"/><circle cx="420" cy="120" r="3" fill="#000"/><circle cx="570" cy="160" r="3" fill="#000"/><circle cx="40" cy="380" r="3" fill="#000"/><circle cx="560" cy="580" r="3" fill="#000"/><circle cx="170" cy="700" r="3" fill="#000"/><circle cx="440" cy="760" r="3" fill="#000"/>
+<!-- saturn -->
+<path d="M30,265 C10,240 160,190 200,215" />
+<clipPath id="sat"><circle cx="115" cy="225" r="58"/></clipPath>
+<circle cx="115" cy="225" r="58" fill="#fff"/>
+<g clip-path="url(#sat)" stroke-width="2.5"><path d="M40,185 Q115,205 190,170"/><path d="M40,207 Q115,227 190,192"/><path d="M40,229 Q115,249 190,214"/><path d="M40,251 Q115,271 190,236"/><path d="M40,273 Q115,293 190,258"/></g>
+<path d="M195,213 C225,235 60,300 30,266" stroke-width="12"/>
+<path d="M195,213 C225,235 60,300 30,266" stroke="#fff" stroke-width="3"/>
+<!-- moon -->
+<circle cx="490" cy="150" r="55" fill="#fff"/>
+<circle cx="470" cy="130" r="14" stroke-width="3"/><circle cx="510" cy="175" r="10" stroke-width="3"/><circle cx="505" cy="125" r="7" stroke-width="3"/><circle cx="465" cy="175" r="6" stroke-width="3"/>
+<!-- comet -->
+<circle cx="80" cy="120" r="16" fill="#fff"/>
+<path d="M95,112 L180,60 M98,124 L190,90 M90,104 L150,45" stroke-width="3"/>
+<!-- smoke -->
+<path d="M150,800 C100,780 110,720 160,725 C170,690 230,690 245,720 L355,720 C370,690 430,690 440,725 C490,720 500,780 450,800 Z" fill="#fff"/>
+<!-- flames -->
+<path d="M240,570 C245,650 270,700 300,760 C330,700 355,650 360,570 Z" fill="#fff"/>
+<path d="M262,578 C266,630 282,665 300,705 C318,665 334,630 338,578 Z" fill="#fff"/>
+<path d="M282,585 C284,615 292,635 300,655 C308,635 316,615 318,585 Z" fill="#fff"/>
+<!-- fins -->
+<clipPath id="finl"><path d="M218,400 L130,565 L222,535 Z"/></clipPath>
+<path d="M218,400 L130,565 L222,535 Z" fill="#fff"/>
+<g clip-path="url(#finl)" stroke-width="2.5"><path d="M161.4,259 L363.9,609.7 M145.8,268 L348.3,618.7 M130.3,277 L332.7,627.7 M114.7,286 L317.2,636.7 M99.1,295 L301.6,645.7 M83.5,304 L286,654.7 M67.9,313 L270.4,663.7 M52.3,322 L254.8,672.7 M36.7,331 L239.2,681.7 M21.1,340 L223.6,690.7 M5.6,349 L208,699.7 M-10,358 L192.4,708.7"/></g>
+<clipPath id="finr"><path d="M382,400 L470,565 L378,535 Z"/></clipPath>
+<path d="M382,400 L470,565 L378,535 Z" fill="#fff"/>
+<g clip-path="url(#finr)" stroke-width="2.5"><path d="M613.9,360.3 L411.4,711 M598.3,351.3 L395.8,702 M582.7,342.3 L380.3,693 M567.2,333.3 L364.7,684 M551.6,324.3 L349.1,675 M536,315.3 L333.5,666 M520.4,306.3 L317.9,657 M504.8,297.3 L302.3,648 M489.2,288.3 L286.7,639 M473.6,279.3 L271.1,630 M458,270.3 L255.6,621 M442.4,261.3 L240,612"/></g>
+<!-- nozzle -->
+<path d="M235,520 L222,582 H378 L365,520 Z" fill="#fff"/>
+<path d="M230,545 H370 M226,565 H374" stroke-width="3"/>
+<!-- body -->
+<clipPath id="rb"><path d="M300,80 C385,165 405,290 392,525 L208,525 C195,290 215,165 300,80 Z"/></clipPath>
+<path d="M300,80 C385,165 405,290 392,525 L208,525 C195,290 215,165 300,80 Z" fill="#fff"/>
+<g clip-path="url(#rb)">
+<path d="M200,190 Q300,215 400,190 L400,60 L200,60 Z" fill="#fff"/>
+<clipPath id="nose"><path d="M200,190 Q300,215 400,190 L400,60 L200,60 Z"/></clipPath>
+<g clip-path="url(#nose)" stroke-width="2.5"><circle cx="270" cy="150" r="8"/><circle cx="330" cy="160" r="8"/><circle cx="300" cy="115" r="8"/><circle cx="250" cy="185" r="8"/><circle cx="350" cy="185" r="8"/></g>
+<path d="M195,445 Q300,470 405,445 L405,540 L195,540 Z" fill="#fff"/>
+<clipPath id="band"><path d="M195,445 Q300,470 405,445 L405,540 L195,540 Z"/></clipPath>
+<g clip-path="url(#band)" stroke-width="2.5"><path d="M237.8,231.9 L545.8,599.1 M219.4,247.3 L527.4,614.5 M201,262.8 L509,629.9 M182.6,278.2 L490.7,645.3 M164.2,293.6 L472.3,660.8 M145.8,309 L453.9,676.2 M127.4,324.5 L435.5,691.6 M109.1,339.9 L417.1,707 M90.7,355.3 L398.7,722.5 M72.3,370.8 L380.4,737.9"/></g>
+</g>
+<path d="M215,215 Q300,238 385,215" stroke-width="3"/>
+<path d="M212,420 Q300,442 388,420" stroke-width="3"/>
+<circle cx="225" cy="230" r="3" fill="#000"/><circle cx="255" cy="240" r="3" fill="#000"/><circle cx="345" cy="240" r="3" fill="#000"/><circle cx="375" cy="230" r="3" fill="#000"/><circle cx="222" cy="405" r="3" fill="#000"/><circle cx="260" cy="415" r="3" fill="#000"/><circle cx="340" cy="415" r="3" fill="#000"/><circle cx="378" cy="405" r="3" fill="#000"/>
+<circle cx="300" cy="320" r="62" fill="#fff"/>
+<circle cx="300" cy="320" r="48" fill="#fff"/>
+<!-- astronaut -->
+<circle cx="300" cy="328" r="30" fill="#fff" stroke-width="3"/>
+<rect x="282" y="314" width="36" height="20" rx="10" fill="#fff" stroke-width="3"/>
+<circle cx="292" cy="324" r="3" fill="#000"/><circle cx="308" cy="324" r="3" fill="#000"/>
+<path d="M293,342 Q300,348 307,342" stroke-width="3"/>
+<path d="M265,358 Q300,345 335,358 L340,368 H260 Z" fill="#fff" stroke-width="3"/>
+<path d="M262,300 Q275,282 295,278" stroke-width="3"/>
+</svg>

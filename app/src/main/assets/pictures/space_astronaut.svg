@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none" stroke="#000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<title>Astronaut</title>
+<polygon points="60,60 65.3,72.7 79,73.8 68.6,82.8 71.8,96.2 60,89 48.2,96.2 51.4,82.8 41,73.8 54.7,72.7" fill="#fff"/><polygon points="530,42 534.8,53.4 547.1,54.4 537.7,62.5 540.6,74.6 530,68.1 519.4,74.6 522.3,62.5 512.9,54.4 525.2,53.4" fill="#fff"/><polygon points="70,454 74.2,464.2 85.2,465.1 76.8,472.2 79.4,482.9 70,477.2 60.6,482.9 63.2,472.2 54.8,465.1 65.8,464.2" fill="#fff"/><polygon points="540,364 544.2,374.2 555.2,375.1 546.8,382.2 549.4,392.9 540,387.2 530.6,392.9 533.2,382.2 524.8,375.1 535.8,374.2" fill="#fff"/><polygon points="560,188 563.2,195.6 571.4,196.3 565.1,201.7 567.1,209.7 560,205.4 552.9,209.7 554.9,201.7 548.6,196.3 556.8,195.6" fill="#fff"/><polygon points="330,736 333.7,744.9 343.3,745.7 336,751.9 338.2,761.3 330,756.3 321.8,761.3 324,751.9 316.7,745.7 326.3,744.9" fill="#fff"/><path d="M150,76 Q150,90 164,90 Q150,90 150,104 Q150,90 136,90 Q150,90 150,76 Z" fill="#fff" stroke-width="3"/><path d="M470,128 Q470,140 482,140 Q470,140 470,152 Q470,140 458,140 Q470,140 470,128 Z" fill="#fff" stroke-width="3"/><path d="M50,290 Q50,300 60,300 Q50,300 50,310 Q50,300 40,300 Q50,300 50,290 Z" fill="#fff" stroke-width="3"/><path d="M545,470 Q545,480 555,480 Q545,480 545,490 Q545,480 535,480 Q545,480 545,470 Z" fill="#fff" stroke-width="3"/><path d="M120,678 Q120,690 132,690 Q120,690 120,702 Q120,690 108,690 Q120,690 120,678 Z" fill="#fff" stroke-width="3"/><circle cx="30" cy="200" r="3" fill="#000"/><circle cx="250" cy="40" r="3" fill="#000"/><circle cx="400" cy="50" r="3" fill="#000"/><circle cx="580" cy="290" r="3" fill="#000"/><circle cx="30" cy="600" r="3" fill="#000"/><circle cx="220" cy="770" r="3" fill="#000"/><circle cx="580" cy="560" r="3" fill="#000"/>
+<clipPath id="earth"><circle cx="490" cy="690" r="100"/></clipPath><circle cx="490" cy="690" r="100" fill="#fff"/><g clip-path="url(#earth)"><path d="M420,630 C450,595 495,620 480,650 C470,680 440,690 445,720 C450,750 410,745 395,710 Z" fill="#fff" stroke-width="3"/><path d="M510,660 C540,635 585,660 570,700 C560,730 530,720 528,750 C520,782 490,772 495,740 C500,710 490,690 510,660 Z" fill="#fff" stroke-width="3"/><path d="M445,768 C470,756 505,780 485,800 L440,795 Z" fill="#fff" stroke-width="3"/></g>
+<path d="M215,470 C130,520 160,610 70,640 C30,652 10,640 -10,660" stroke-width="3"/>
+<!-- backpack -->
+<rect x="190" y="345" width="220" height="205" rx="30" fill="#fff"/>
+<!-- legs -->
+<path d="M262,540 Q255,610 232,655" stroke-width="66"/><path d="M262,540 Q255,610 232,655" stroke="#fff" stroke-width="56"/><path d="M338,540 Q352,605 382,645" stroke-width="66"/><path d="M338,540 Q352,605 382,645" stroke="#fff" stroke-width="56"/>
+<rect x="186" y="645" width="88" height="46" rx="20" fill="#fff" transform="rotate(12 230 668)"/>
+<path d="M190,676 L268,692" stroke-width="3" transform="rotate(12 230 668)"/>
+<rect x="345" y="630" width="88" height="46" rx="20" fill="#fff" transform="rotate(-28 389 653)"/>
+<path d="M349,661 L427,677" stroke-width="3" transform="rotate(-28 389 653)"/>
+<!-- arms -->
+<path d="M228,400 Q160,392 142,315" stroke-width="60"/><path d="M228,400 Q160,392 142,315" stroke="#fff" stroke-width="50"/><path d="M372,400 Q440,430 460,500" stroke-width="60"/><path d="M372,400 Q440,430 460,500" stroke="#fff" stroke-width="50"/>
+<path d="M118,318 H166" stroke-width="22"/><path d="M118,318 H166" stroke="#fff" stroke-width="12"/>
+<ellipse cx="114" cy="278" rx="10" ry="16" transform="rotate(-30 114 278)" fill="#fff"/><circle cx="140" cy="290" r="30" fill="#fff"/>
+<path d="M440,498 H482" stroke-width="22" transform="rotate(20 461 498)"/><path d="M440,498 H482" stroke="#fff" stroke-width="12" transform="rotate(20 461 498)"/>
+<circle cx="464" cy="526" r="30" fill="#fff"/>
+<!-- suit -->
+<path d="M222,372 Q222,350 248,346 H352 Q378,350 378,372 V548 Q378,562 362,562 H238 Q222,562 222,548 Z" fill="#fff"/>
+<rect x="222" y="500" width="156" height="24" fill="#fff"/><rect x="285" y="497" width="30" height="30" rx="6" fill="#fff"/>
+<polygon points="300,503 302.4,508.7 308.6,509.2 303.9,513.3 305.3,519.3 300,516 294.7,519.3 296.1,513.3 291.4,509.2 297.6,508.7" fill="#fff" stroke-width="3"/>
+<rect x="252" y="398" width="96" height="70" rx="10" fill="#fff"/>
+<circle cx="275" cy="420" r="9" fill="#fff" stroke-width="3"/><circle cx="300" cy="420" r="9" fill="#fff" stroke-width="3"/><circle cx="325" cy="420" r="9" fill="#fff" stroke-width="3"/>
+<rect x="266" y="442" width="68" height="12" rx="6" fill="#fff" stroke-width="3"/>
+<path d="M232,540 H368" stroke-width="3"/>
+<!-- helmet -->
+<circle cx="182" cy="250" r="20" fill="#fff"/><circle cx="418" cy="250" r="20" fill="#fff"/>
+<path d="M370,165 L395,118" stroke-width="3"/><circle cx="398" cy="112" r="9" fill="#fff"/>
+<circle cx="300" cy="248" r="115" fill="#fff"/>
+<ellipse cx="300" cy="256" rx="84" ry="74" fill="#fff"/>
+<path d="M240,215 Q252,192 278,186" stroke-width="3"/><path d="M236,240 Q236,232 239,226" stroke-width="3"/>
+<circle cx="270" cy="250" r="13" fill="#000"/>
+<circle cx="274.6" cy="245.4" r="4.5" fill="#fff" stroke="none"/><circle cx="330" cy="250" r="13" fill="#000"/>
+<circle cx="334.6" cy="245.4" r="4.5" fill="#fff" stroke="none"/>
+<path d="M276,284 Q300,304 324,284" />
+<circle cx="250" cy="282" r="12" stroke-width="3"/><circle cx="350" cy="282" r="12" stroke-width="3"/>
+<rect x="232" y="352" width="136" height="28" rx="14" fill="#fff"/>
+<path d="M252,352 V380 M276,352 V380 M300,352 V380 M324,352 V380 M348,352 V380" stroke-width="3"/>
+</svg>

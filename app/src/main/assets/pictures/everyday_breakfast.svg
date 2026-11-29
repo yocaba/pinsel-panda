@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" stroke="#000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<title>Breakfast</title>
+<!-- window -->
+<rect x="300" y="40" width="200" height="160" fill="#fff"/><path d="M400,40 V200 M300,120 H500" stroke-width="3"/>
+<path d="M330,100 C321,100 321,88 331.5,87.4 C333,76 351,74.5 355.5,85 C361.5,76 378,79 375,91 C384,92.5 384,100 375,100 Z" fill="#fff"/><path d="M420,160 C412.5,160 412.5,150 421.2,149.5 C422.5,140 437.5,138.8 441.2,147.5 C446.2,140 460,142.5 457.5,152.5 C465,153.8 465,160 457.5,160 Z" fill="#fff"/>
+<path d="M280,30 Q310,120 290,215 H322 Q338,120 316,30 Z M520,30 Q490,120 510,215 H478 Q462,120 484,30 Z" fill="#fff"/>
+<rect x="272" y="22" width="256" height="12" rx="5" fill="#fff"/>
+<!-- table -->
+<rect x="0" y="430" width="800" height="18" fill="#fff"/>
+<clipPath id="cloth"><rect x="0" y="448" width="800" height="152"/></clipPath>
+<rect x="0" y="448" width="800" height="152" fill="#fff"/>
+<g clip-path="url(#cloth)" stroke-width="3"><path d="M20,448 V600 M60,448 V600 M100,448 V600 M140,448 V600 M180,448 V600 M220,448 V600 M260,448 V600 M300,448 V600 M340,448 V600 M380,448 V600 M420,448 V600 M460,448 V600 M500,448 V600 M540,448 V600 M580,448 V600 M620,448 V600 M660,448 V600 M700,448 V600 M740,448 V600 M780,448 V600 M0,468 H800 M0,508 H800 M0,548 H800 M0,588 H800"/></g>
+<!-- cup -->
+<path d="M150,295 C140,275 165,262 152,242 M180,295 C170,275 195,262 182,242 M210,295 C200,275 225,262 212,242"/>
+<ellipse cx="170" cy="428" rx="88" ry="12" fill="#fff"/>
+<path d="M226,334 C278,334 278,398 220,394" stroke-width="18"/><path d="M226,334 C278,334 278,398 220,394" stroke="#fff" stroke-width="8"/>
+<path d="M110,310 H230 L222,412 Q170,428 118,412 Z" fill="#fff"/>
+<path d="M170,378 C142,360 152,338 170,352 C188,338 198,360 170,378 Z" fill="#fff"/>
+<!-- plate -->
+<ellipse cx="390" cy="422" rx="150" ry="20" fill="#fff"/>
+<path d="M282,418 V335 C270,305 302,287 328,305 C354,287 386,305 374,335 V418 Z" fill="#fff"/><path d="M294,418 V339 C288,319 308,311 328,319 C348,311 368,319 362,339 V418" stroke-width="3"/><path d="M318,418 V356 C306,326 338,308 364,326 C390,308 422,326 410,356 V418 Z" fill="#fff"/><path d="M330,418 V360 C324,340 344,332 364,340 C384,332 404,340 398,360 V418" stroke-width="3"/>
+<path d="M420,418 C414,398 446,390 466,398 C490,388 520,400 514,418 Z" fill="#fff"/>
+<ellipse cx="466" cy="407" rx="18" ry="9" fill="#fff"/>
+<!-- juice -->
+<path d="M612,300 L644,226" stroke-width="10"/><path d="M612,300 L644,226" stroke="#fff" stroke-width="0"/>
+<path d="M565,270 H635 L626,420 H574 Z" fill="#fff"/><path d="M567,300 H633" stroke-width="3"/>
+<path d="M548,272 A22,22 0 0,1 592,272 Z" fill="#fff"/><path d="M570,272 V252 M570,272 L555,258 M570,272 L585,258" stroke-width="3"/>
+<!-- jam -->
+<rect x="672" y="350" width="58" height="72" rx="10" fill="#fff"/>
+<rect x="668" y="330" width="66" height="22" rx="5" fill="#fff"/>
+<rect x="682" y="370" width="38" height="32" rx="4" fill="#fff" stroke-width="3"/><path d="M701,394.1 C688.4,386 692.9,376.1 701,382.4 C709.1,376.1 713.6,386 701,394.1 Z" fill="#fff"/>
+</svg>
